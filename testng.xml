@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ACKO Automation Suite">
+<listeners>
+    <listener class-name="com.acko.tests.MyTestListener"/>
+</listeners>
+    <test name="Multiple Classes Testing">
+
+        
+        <classes>
+
+            <class name="com.acko.tests.FirstTestNGBasics"/>
+
+            <class name="com.acko.tests.TestNGGroupsDemo"/>
+
+            <class name="com.acko.tests.SixTestNGPriorityDemo"/>
+
+        </classes>
+
+    </test>
+
+</suite>

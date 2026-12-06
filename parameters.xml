@@ -1,0 +1,18 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ACKO Parameters Suite">
+
+    <test name="Login Parameter Test">
+<parameter name="url" value="https://www.acko.com/"/>
+        <parameter name="username" value="shree"/>
+        <parameter name="password" value="test123"/>
+
+        <classes>
+            <class name="com.acko.tests.elevenTestNGParametersDemo"/>
+            <class name="com.acko.tests.twelSeleniumParametersDemo"/>
+        </classes>
+
+    </test>
+
+</suite>
