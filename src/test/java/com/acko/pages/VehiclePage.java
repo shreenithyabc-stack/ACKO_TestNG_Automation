@@ -14,9 +14,8 @@ public class VehiclePage {
         this.driver = driver;
     }
 
-    public void searchVehicle(String vehicle) {
-
-        driver.findElement(searchBox).sendKeys(vehicle);
-
+    public void searchVehicle(String vehicleName) {
+        driver.findElement(searchBox).sendKeys(vehicleName);
+        driver.findElement(searchBox).submit();
     }
 }

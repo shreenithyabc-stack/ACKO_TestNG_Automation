@@ -1,50 +1,40 @@
+
 package com.acko.tests;
 
 import org.testng.ITestListener;
 import org.testng.ITestResult;
+import org.testng.ITestContext;
 
 public class MyTestListener implements ITestListener {
 
     @Override
     public void onTestStart(ITestResult result) {
-        System.out.println("TEST STARTED: "
-                + result.getName());
+        System.out.println("TEST STARTED: " + result.getName());
     }
 
     @Override
     public void onTestSuccess(ITestResult result) {
-        System.out.println("TEST PASSED: "
-                + result.getName());
+        System.out.println("TEST PASSED: " + result.getName());
     }
 
     @Override
     public void onTestFailure(ITestResult result) {
-        System.out.println("TEST FAILED: "
-                + result.getName());
-
-        System.out.println("Failure reason: "
-                + result.getThrowable());
+        System.out.println("TEST FAILED: " + result.getName());
+        System.out.println("Failure reason: " + result.getThrowable());
     }
 
     @Override
     public void onTestSkipped(ITestResult result) {
-        System.out.println("TEST SKIPPED: "
-                + result.getName());
+        System.out.println("TEST SKIPPED: " + result.getName());
     }
 
     @Override
-    public void onStart(
-            org.testng.ITestContext context) {
-
+    public void onStart(ITestContext context) {
         System.out.println("Test execution started");
     }
 
     @Override
-    public void onFinish(
-            org.testng.ITestContext context) {
-
+    public void onFinish(ITestContext context) {
         System.out.println("Test execution completed");
     }
-
-
 }
